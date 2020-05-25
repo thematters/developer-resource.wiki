@@ -15,6 +15,7 @@ The following labels are used to categorize issues.
 | `needs more info` | not possible to assign a type label due to missing information|
 | `bug` | the implementation of a feature is not correct|
 | `feature request` | request for a new feature|
+| `design` | design needed or design related issue|
 | `enhancement` | improving existing functionalities or performances|
 | `under discussion` | not decided whether the issue is a bug or feature|
 | `debt` | improve the implementation/architecture|
