@@ -1,4 +1,4 @@
-# Issues Triaging and Resolving
+# Issues Triaging
 
 General issue triaging process for all repos.
 
