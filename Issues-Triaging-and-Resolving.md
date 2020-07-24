@@ -29,6 +29,10 @@ The following labels are also used to provide additional classification.
 | `help wanted` | worth implementing but not picked up by core team due to bandwidth etc.|
 | `good first issues` | issues easy to pickup for a first time contributor|
 
+# Issues Resolving
+
+General issue resolving process for all repos.
+
 ## Resolving Process
 
 Issues that are picked up should be added to the [corresponding projects](https://github.com/orgs/thematters/projects), and tracked according to project setup.
