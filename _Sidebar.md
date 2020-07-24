@@ -1,2 +1,2 @@
 * English
-  * [Issues Triaging](./Issues-Triaging)
+  * [Issues Triaging and Resolving](./Issues-Triaging-and-Resolving)
