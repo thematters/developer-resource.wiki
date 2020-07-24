@@ -8,18 +8,23 @@ Issues should be labeled as soon as possible, displaying issue category and whet
 
 ## Categorizing Issues
 
-The following labels are used to categorize issues.
+The following labels categorize basic types of issues.
 
 |Type|Description|
 |---|---|
-| `needs more info` | not possible to assign a type label due to missing information|
+| `question` | general questions, can be closed if answered or documentation added|
 | `bug` | the implementation of a feature is not correct|
 | `feature request` | request for a new feature|
-| `design` | design needed or design related issue|
 | `enhancement` | improving existing functionalities or performances|
+| `community` | issues related to our community rules or collaboration processes|
+
+The following labels are also used to provide additional classification.
+ 
+|Type|Description|
+|---|---|
+| `needs more info` | not possible to assign a type label due to missing information|
+| `design` | design needed or design related issue|
 | `under discussion` | not decided whether the issue is a bug or feature|
-| `debt` | improve the implementation/architecture|
-| `question` | we should direct questions to StackOverflow|
 | `documentation` | documentation needed|
 | `help wanted` | worth implementing but not picked up by core team due to bandwidth etc.|
-| `community` | issues related to our community rules or processes|
+| `good first issues` | issues easy to pickup for a first time contributor|
