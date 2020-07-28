@@ -1,20 +1,21 @@
-<details>
-<summary>English</summary>
 
-* [Issues Triaging and Resolving](./Issues-Triaging-and-Resolving)
-</details>
+繁體中文
 
+* [議題分類與解決](./議題分類與解決)
+* [拉取請求提交與審閱](./拉取請求提交與審閱)
 
-<details>
-<summary>繁體中文</summary>
-
-* [Issue分類與解決](./Issue分類與解決)
-</details>
 
 
 <details>
 <summary>简体中文</summary>
 
-* [Issue分类与解决](./Issue分类与解决)
+* [议题分类与解决](./议题分类与解决)
+* [拉取请求提交与审阅](./拉取请求提交与审阅)
 </details>
-  
+
+<details>
+<summary>English</summary>
+
+* [Issues Triaging and Resolving](./Issues-Triaging-and-Resolving)
+* [Pull-Requests-Submission-and-Review](./Pull-Requests-Submission-and-Review)
+</details>
