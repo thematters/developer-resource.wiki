@@ -18,4 +18,10 @@
 
 * [Issues Triaging and Resolving](./Issues-Triaging-and-Resolving)
 * [Pull-Requests-Submission-and-Review](./Pull-Requests-Submission-and-Review)
+
+  <details>
+  <summary>OAuth</summary>
+
+  * [Scopes](./Scopes)
+  </details>
 </details>
