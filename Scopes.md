@@ -31,7 +31,7 @@ The following fields aren't public, so you should request what you need in the s
 | `User.status.unreadNoticeCount`|                             |
 | `User.liker.total`             |                             |
 
-Currently, we only support querying from `viewer` root, and the pattern of Query scope will be `query:viewer:${fieldName}` (nested fields split with `:`):
+Currently, we only support querying from `viewer` root, and the pattern of Query scope is `query:viewer:${fieldName}` (nested fields split with `:`):
 
 ```bash
 # to access the viewer's email
@@ -46,7 +46,7 @@ query:viewer:status
 
 The following mutations aren't public, so you should request what you need in the scopes.
 
-### Article & Tag
+#### Article & Tag
 | Name                      | Related priviate fields | Group                  |
 | ------------------------- | ----------------------- | ---------------------- |
 | publishArticle            | `User.drafts`           | `level2`               |
@@ -58,7 +58,7 @@ The following mutations aren't public, so you should request what you need in th
 | updateArticlesTags        |                         | `level1`               |
 | deleteArticlesTags        |                         | `level1`               |
 
-### Comment
+#### Comment
 | Name                      | Related priviate fields | Group                  |
 | ------------------------- | ----------------------- | ---------------------- |
 | putComment                |                         | `level2`               |
@@ -68,13 +68,13 @@ The following mutations aren't public, so you should request what you need in th
 | unvoteComment             |                         | `level1`               |
 | updateCommentsState       |                         | `level2`               |
 
-### Draft
+#### Draft
 | Name                      | Related priviate fields | Group                  |
 | ------------------------- | ----------------------- | ---------------------- |
 | putDraft                  | `User.drafts`           | `level3`               |
 | deleteDraft               | `User.drafts`           | `level2`               |
 
-### Payment
+#### Payment
 | Name                      | Related priviate fields | Group                  |
 | ------------------------- | ----------------------- | ---------------------- |
 | addCredit                 | `User.wallet`           | `level3`               |
@@ -82,7 +82,7 @@ The following mutations aren't public, so you should request what you need in th
 | payout                    | `User.wallet`           | `level3`               |
 | connectStripeAccount      | `User.wallet`           | `level3`               |
 
-### User
+#### User
 | Name                      | Related priviate fields | Group                  |
 | ------------------------- | ----------------------- | ---------------------- |
 | changeEmail               | `User.info.email`       | `level3`               |
@@ -98,7 +98,7 @@ The following mutations aren't public, so you should request what you need in th
 | clearSearchHistory        | `User.activity`         | `level3`               |
 | migration                 |                         | `level1`               |
 
-### System
+#### System
 | Name                      | Related priviate fields | Group                  |
 | ------------------------- | ----------------------- | ---------------------- |
 | singleFileUpload          |                         | `level3`               |
