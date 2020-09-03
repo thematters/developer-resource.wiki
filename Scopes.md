@@ -124,11 +124,11 @@ mutation:level3 # invalid
 
 ## Scope Permission
 In order to help you understand how scope permission works, we list some samples in below:
-| Scope                         | Can Access                                                       | Can't Access                      |
-|-------------------------------|------------------------------------------------------------------|-----------------------------------|
-| `query:viewer`                | `query:viewer`, `query:viewer:info`                              | N/A                               |
-| `query:viewer:info`           | `query:viewer:info`, `query:viewer:info:email`                   | `query:viewer`                    |
-| `mutation:level1`             | `mutation:level1:verifyEmail`, `mutation:level1:toggleFollowTag` | N/A                               |
-| `mutation:level1:verifyEmail` | `mutation:level1:verifyEmail`                                    | `mutation:level1:toggleFollowTag` |
-| `mutation:level3`             | N/A                                                              | N/A                               |
-| `mutation:level3:payTo`       | `mutation:level3:payTo`                                          | `mutation:level3:payOut`          |
+| Scope                         | Can Access                                                         | Can't Access                      |
+|-------------------------------|--------------------------------------------------------------------|-----------------------------------|
+| `query:viewer`                | `query:viewer`<br>`query:viewer:info`                              | N/A                               |
+| `query:viewer:info`           | `query:viewer:info`<br>`query:viewer:info:email`                   | `query:viewer`                    |
+| `mutation:level1`             | `mutation:level1:verifyEmail`<br>`mutation:level1:toggleFollowTag` | N/A                               |
+| `mutation:level1:verifyEmail` | `mutation:level1:verifyEmail`                                      | `mutation:level1:toggleFollowTag` |
+| `mutation:level3`             | N/A                                                                | N/A                               |
+| `mutation:level3:payTo`       | `mutation:level3:payTo`                                            | `mutation:level3:payOut`          |
