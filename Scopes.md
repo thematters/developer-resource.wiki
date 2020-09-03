@@ -31,7 +31,7 @@ The following fields aren't public, so you should request what you need in the s
 | `User.status.unreadNoticeCount`|                             |
 | `User.liker.total`             |                             |
 
-Currently, we only support querying from `viewer` root, and the pattern of Query scope is `query:viewer:${fieldName}` (nested fields split with `:`):
+Currently, we only support query that starts from the `viewer` root. The pattern of Query scope is `query:viewer:${fieldName}` (nested fields split with `:`):
 
 ```bash
 # to access the viewer's email
@@ -121,3 +121,14 @@ mutation:level2:updateCommentsState
 mutation:level3:payTo # valid
 mutation:level3 # invalid
 ```
+
+## Scope Permission
+In order to help you understand how scope permission works, we list some samples in below:
+| Scope                         | Can Access                                                       | Can't Access                      |
+|-------------------------------|------------------------------------------------------------------|-----------------------------------|
+| `query:viewer`                | `query:viewer`, `query:viewer:info`                              | N/A                               |
+| `query:viewer:info`           | `query:viewer:info`, `query:viewer:info:email`                   | `query:viewer`                    |
+| `mutation:level1`             | `mutation:level1:verifyEmail`, `mutation:level1:toggleFollowTag` | N/A                               |
+| `mutation:level1:verifyEmail` | `mutation:level1:verifyEmail`                                    | `mutation:level1:toggleFollowTag` |
+| `mutation:level3`             | N/A                                                              | N/A                               |
+| `mutation:level3:payTo`       | `mutation:level3:payTo`                                          | `mutation:level3:payOut`          |
