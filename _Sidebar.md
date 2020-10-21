@@ -19,5 +19,5 @@
 * [Issues Triaging and Resolving](./Issues-Triaging-and-Resolving)
 * [Pull-Requests-Submission-and-Review](./Pull-Requests-Submission-and-Review)
 * [OAuth Scopes](./Scopes)
-* [Client-Server Data Flow](./Client-Server-Data-Flow)
+* [Client-Server Data Flow](./Client‐Server-Data-Flow)
 </details>
