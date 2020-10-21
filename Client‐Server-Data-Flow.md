@@ -12,7 +12,7 @@ Take the homepage as an example, the user & data flow will be:
 3) Client fires [a private query](https://github.com/thematters/matters-web/blob/v3.16.0/src/components/Root/index.tsx#L78-L105) for viewer info, which determines whether more private fetch should be fired or not;
 4) Client fires [a private query](https://github.com/thematters/matters-web/blob/v3.16.0/src/views/Home/Feed/index.tsx#L120-L146) if the viewer is a logged-in user, which includes fields like `Article.subscribed`;
 
-Note: protected routes are [login required and skipped SSR](https://github.com/thematters/matters-web/blob/v3.16.0/src/components/Protected/index.tsx) (above step 2).
+**Note:** protected routes are [login required and skipped SSR](https://github.com/thematters/matters-web/blob/v3.16.0/src/components/Protected/index.tsx) (above step 2).
 
 ## CSR & SSR
 
