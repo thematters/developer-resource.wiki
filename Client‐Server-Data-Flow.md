@@ -1,5 +1,7 @@
 Data flow among our [client](https://matters.news) and servers are complicated.
 
+### Public & Private Query
+
 ### Client
 
 ### SSR Server
