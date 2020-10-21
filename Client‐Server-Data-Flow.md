@@ -8,11 +8,11 @@ Take the homepage as an example, the user & data flow will be:
 <img src="/thematters/developer-resource/wiki/images/data-flow.png" width="70%" />
 
 1) Open [matters.news](https://matters.news);
-2) SSR (server-side rendering) server fires [a public query](https://github.com/thematters/matters-web/blob/v3.16.0/src/views/Home/Feed/index.tsx#L101-L112) for the main feed, which includes data like `Article.title`;
+2) SSR (server-side rendering) server fires [a public query](https://github.com/thematters/matters-web/blob/v3.16.0/src/views/Home/Feed/index.tsx#L101-L112) for the main feed, which includes fields like `Article.title`;
 3) Client fires [a private query](https://github.com/thematters/matters-web/blob/v3.16.0/src/components/Root/index.tsx#L78-L105) for viewer info, which determines whether more private fetch should be fired or not;
-4) Client fires [a private query](https://github.com/thematters/matters-web/blob/v3.16.0/src/views/Home/Feed/index.tsx#L120-L146) if the viewer is a logged-in user, which includes data like `Article.subscribed`;
+4) Client fires [a private query](https://github.com/thematters/matters-web/blob/v3.16.0/src/views/Home/Feed/index.tsx#L120-L146) if the viewer is a logged-in user, which includes fields like `Article.subscribed`;
 
-### Protected Routes
+Note: protected routes are [login required and skipped SSR](https://github.com/thematters/matters-web/blob/v3.16.0/src/components/Protected/index.tsx) (above step 2).
 
 ## CSR & SSR
 
