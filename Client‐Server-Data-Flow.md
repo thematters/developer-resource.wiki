@@ -9,14 +9,14 @@ Take the homepage as an example, the user & data flow will be:
 
 1) Open [matters.news](https://matters.news);
 2) SSR (server-side rendering) server fires [a public query](https://github.com/thematters/matters-web/blob/v3.16.0/src/views/Home/Feed/index.tsx#L101-L112) for the main feed, which includes fields like `Article.title`;
-3) Client fires [a private query](https://github.com/thematters/matters-web/blob/v3.16.0/src/components/Root/index.tsx#L78-L105) for viewer info, which determines whether more private fetch should be fired or not;
-4) Client fires [a private query](https://github.com/thematters/matters-web/blob/v3.16.0/src/views/Home/Feed/index.tsx#L120-L146) if the viewer is a logged-in user, which includes fields like `Article.subscribed`;
+3) Client fires [a private query](https://github.com/thematters/matters-web/blob/v3.16.0/src/components/Root/index.tsx#L78-L105) for viewer info;
+4) Client fires [a private query](https://github.com/thematters/matters-web/blob/v3.16.0/src/views/Home/Feed/index.tsx#L120-L146) if the viewer is logged-in, which includes fields like `Article.subscribed`;
 
 **Note:** protected routes are [login required and SSR skipped](https://github.com/thematters/matters-web/blob/v3.16.0/src/components/Protected/index.tsx) (Step 2).
 
 
 ## Cookies
-When the user tries to log in, the API server will [set cookies](https://github.com/thematters/matters-server/blob/eed54cf46a70fc88ebb2065f1f99e98ef5360300/src/common/utils/cookie.ts#L51-L56) with token and user group, they have slightly different:
+When the user logs in, the API server will [set cookies](https://github.com/thematters/matters-server/blob/eed54cf46a70fc88ebb2065f1f99e98ef5360300/src/common/utils/cookie.ts#L51-L56) with token and user group, they have slightly different:
 
 * **Token** (`__token`) is used to identify the viewer and included by private queries, which is **HttpOnly on**.
 * **User Group** (`__user_group`) is used to store the viewer's group and [injected into a custom HTTP header `x-user-group`](https://github.com/thematters/matters-web/blob/1f3b199f1ae3db66244927535e00114b3a4fbce8/src/common/utils/withApollo.ts#L130-L144), which is **HttpOnly off**, otherwise client won't be able to access it.
