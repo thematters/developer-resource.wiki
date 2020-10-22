@@ -35,6 +35,6 @@ Let's say we split users into groups `A` and `B`, there will be 3 cache copies: 
 ### Redis 
 Since CDN only caches public queries from the SSR server and the vast amount of others are hit the API server directly, we have put a Redis to back it, which is managing by [an Apollo plugin](https://github.com/thematters/apollo-response-cache) we built.
 
-There will be 4 cache copies. For public queries, it splits caches into three, just like CDN does. For private queries (Step 4 & 5), it's based on [`viewer.id`](https://github.com/thematters/matters-server/blob/eed54cf46a70fc88ebb2065f1f99e98ef5360300/src/routes/graphql.ts#L117-L124).
+There will be 4 cache copies. For public queries, it splits caches into three based on the [user group](https://github.com/thematters/matters-server/blob/eed54cf46a70fc88ebb2065f1f99e98ef5360300/src/routes/graphql.ts#L120), just like CDN does. For private queries (Step 4 & 5), based on [`viewer.id`](https://github.com/thematters/matters-server/blob/eed54cf46a70fc88ebb2065f1f99e98ef5360300/src/routes/graphql.ts#L119).
 
 <img src="/thematters/developer-resource/wiki/images/redis-caching.png" width="70%" />
