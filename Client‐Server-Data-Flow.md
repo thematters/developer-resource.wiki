@@ -19,7 +19,7 @@ Take the homepage as an example, the user & data flow will be:
 When the user logs in, the API server will [set cookies](https://github.com/thematters/matters-server/blob/eed54cf46a70fc88ebb2065f1f99e98ef5360300/src/common/utils/cookie.ts#L51-L56) with token and user group, they have slightly different:
 
 * **Token** (`__token`) is used to identify the user and included by private queries, which is **HttpOnly on**.
-* **User Group** (`__user_group`) is used to store the user's group and [injected into a custom HTTP header `x-user-group`](https://github.com/thematters/matters-web/blob/1f3b199f1ae3db66244927535e00114b3a4fbce8/src/common/utils/withApollo.ts#L130-L144), which is **HttpOnly off**, otherwise client won't be able to access it.
+* **User Group** (`__user_group`) is used to identify the user's group and [injected into a custom HTTP header `x-user-group`](https://github.com/thematters/matters-web/blob/1f3b199f1ae3db66244927535e00114b3a4fbce8/src/common/utils/withApollo.ts#L130-L144), which is **HttpOnly off**, otherwise client won't be able to access it.
 
 
 ## Caching
