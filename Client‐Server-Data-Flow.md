@@ -37,3 +37,4 @@ Since CDN only caches public queries from the SSR server and the vast amount of 
 
 There will be 4 cache copies. For public queries, it splits caches into three, just like CDN does. For private queries (Step 4 & 5), it's based on [`viewer.id`](https://github.com/thematters/matters-server/blob/eed54cf46a70fc88ebb2065f1f99e98ef5360300/src/routes/graphql.ts#L117-L124).
 
+<img src="/thematters/developer-resource/wiki/images/redis-caching.png" width="70%" />
