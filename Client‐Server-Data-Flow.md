@@ -28,4 +28,6 @@ We have two caching components: CDN (CloudFront) in front of the SSR server and 
 ### CDN
 CDN will be hit when the user initially opens the website (Step 1 & 2), which caches the response from SSR server based on `x-user-group` HTTP header. Let's say we split users into groups `A` and `B`, there will be three cache copies: one for `A`, one for `B`, and one for requests without `x-user-group`. 
 
+<img src="/thematters/developer-resource/wiki/images/cdn-caching.png" width="70%" />
+
 ### Redis 
